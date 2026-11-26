@@ -1,16 +1,11 @@
 <!-- ═════════ HEADER ═════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:321D2B,50:70445C,100:B98AA5&text=Habiba%20Kayid&fontColor=F3E7E8&fontSize=60&fontAlignY=36&desc=Frontend%20Developer%20%C2%B7%20Angular%20%26%20TypeScript&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Habiba Kayid banner" />
-</p>
+<h1 align="center">Habiba Kayid</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C084A0&center=true&vCenter=true&width=550&lines=Building+Modern+Web+Experiences;Passionate+About+Angular+%26+Frontend;Turning+Ideas+Into+Clean+Code;Always+Learning+%26+Growing" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=habibakayid&label=Profile+views&color=C084A0&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Open_to-Opportunities-70445C?style=for-the-badge" alt="Open to opportunities" />
-</p>
+
 
 <p align="center">
   <a href="mailto:habibakayid@gmail.com"><img src="https://img.shields.io/badge/Email-C084A0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -19,19 +14,19 @@
 </p>
 
 <!-- ═════════ ABOUT ═════════ -->
-## ✨ About
+##  About
 
 <table>
   <tr>
-    <td>🎓 <b>CS Student</b><br/>Helwan University, FCAI</td>
-    <td>🅰️ <b>Focus</b><br/>Angular · TypeScript</td>
-    <td>📚 <b>Training</b><br/>Route · NTI (MEAN)</td>
-    <td>🔭 <b>Learning</b><br/>Node.js · DSA · Architecture</td>
+    <td> <b>CS Student</b><br/>Helwan University, FCAI</td>
+    <td> <b>Focus</b><br/>Angular · TypeScript</td>
+    <td> <b>Training</b><br/>Route · NTI (MEAN)</td>
+    <td> <b>Learning</b><br/>Node.js · DSA · Architecture</td>
   </tr>
 </table>
 
 <!-- ═════════ SKILLS ═════════ -->
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,tailwind,bootstrap&perline=7" alt="Frontend" />
@@ -63,7 +58,7 @@ Standalone Components · Directives & Pipes · Control Flow · Services & DI · 
 </details>
 
 <!-- ═════════ PROJECT ═════════ -->
-## 🚀 Featured Project
+##  Featured Project
 
 <p align="center">
   <a href="https://github.com/habibakayid/wasla">
@@ -81,20 +76,20 @@ Standalone Components · Directives & Pipes · Control Flow · Services & DI · 
 </p>
 
 <!-- ═════════ NOW LEARNING (animated) ═════════ -->
-## 🌱 Now Learning
+##  Now Learning
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=E8AFC7&center=true&vCenter=true&width=600&lines=Angular+Architecture+%F0%9F%85%B0%EF%B8%8F;Node.js+%26+Backend+Development+%E2%9A%99%EF%B8%8F;Data+Structures+%26+Algorithms+%F0%9F%A7%A0;Design+Patterns+%26+Clean+Code+%E2%9C%A8" alt="Now learning" />
 </p>
 
 <!-- ═════════ ACHIEVEMENTS ═════════ -->
-## 🏆 Achievements
+##  Achievements
 
 <table>
   <tr>
-    <td align="center">🥇<br/><b>Best Member</b><br/>STP</td>
-    <td align="center">👥<br/><b>Active Member</b><br/>STP</td>
-    <td align="center">👥<br/><b>Active Member</b><br/>SBS</td>
+    <td align="center"><br/><b>Best Member</b><br/>STP</td>
+    <td align="center"><br/><b>Active Member</b><br/>STP</td>
+    <td align="center"><br/><b>Active Member</b><br/>SBS</td>
   </tr>
 </table>
 
