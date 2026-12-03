@@ -13,7 +13,7 @@
   <a href="https://github.com/habibakayid"><img src="https://img.shields.io/badge/GitHub-321D2B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<!-- ═════════ ABOUT ═════════ -->
+
 ##  About
 
 <table>
